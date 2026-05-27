@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-[#0a0a0a] text-[#ededed] font-sans antialiased overflow-x-hidden;
+  margin: 0;
+  min-height: 100vh;
+}

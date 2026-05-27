@@ -1,0 +1,8 @@
+{
+  "name": "Futuristic Profile",
+  "description": "A personal profile website with futuristic visuals and glassmorphism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
